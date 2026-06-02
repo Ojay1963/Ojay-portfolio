@@ -168,6 +168,26 @@ const projects = [
     github: 'https://github.com/Ojay1963/Cars.git',
   },
   {
+    title: 'Success Academy',
+    kicker: 'Mobile-first school website with student and parent portal',
+    tags: ['React', 'TypeScript', 'Node.js', 'Express', 'Tailwind CSS', 'shadcn/ui', 'Vite'],
+    role: 'Full Stack Developer',
+    timeline: 'School website and portal platform',
+    description: 'A comprehensive mobile-first school website for a nursery, primary, and secondary institution, complete with an authenticated portal for students and parents.',
+    problem: 'I built the full public-facing site covering admissions, academics, news, gallery, and program pages for each school level, alongside a secure portal system with separate activation flows for students and parents.',
+    outcome: 'This matters because an educational institution needs both a credible marketing website and a functional internal portal, and combining both in one cohesive product gives staff, parents, and students a single place to interact with the school.',
+    highlights: [
+      'Public site with home, about, admissions, academics, news, gallery, FAQ, and contact pages',
+      'Dedicated program pages for nursery, primary, and secondary school levels',
+      'Student result checker and academic calendar',
+      'Authenticated portal with student and parent activation, login, and password reset flows',
+    ],
+    imageSrc: '/project-previews/success-academy.png',
+    imageAlt: 'Screenshot preview of the Success Academy school website',
+    demo: 'https://success-academy-client-eqy3.vercel.app/',
+    github: 'https://github.com/Ojay1963/Success-Academy.git',
+  },
+  {
     title: 'ToolboxHub',
     kicker: 'Search-first utility platform for micro-tools',
     tags: ['Next.js', 'React', 'Tailwind CSS', 'Search UX', 'SEO'],
@@ -295,7 +315,7 @@ const workflow = [
 ]
 
 const trustStats = [
-  { value: '6+', label: 'production-style product builds' },
+  { value: '7+', label: 'production-style product builds' },
   { value: '5', label: 'core solution types across commerce, tools, SaaS, and marketplaces' },
   { value: '100%', label: 'focus on responsive, maintainable delivery' },
 ]

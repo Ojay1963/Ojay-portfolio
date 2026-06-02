@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:success-academy-client-eqy3.vercel.app)",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}
