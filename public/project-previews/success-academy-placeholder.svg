@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" fill="none">
+  <rect width="1600" height="1100" fill="#E7EAEE"/>
+  <rect x="104" y="92" width="1392" height="916" rx="22" fill="#F7F8FA" stroke="#C9D0D8" stroke-width="4"/>
+  <path d="M126 114C126 101.85 135.85 92 148 92H1452C1476.3 92 1496 111.7 1496 136V194H104V136C104 111.7 123.7 92 148 92H126Z" fill="#0E1A2B"/>
+  <circle cx="158" cy="144" r="13" fill="#C9D0D8"/>
+  <circle cx="204" cy="144" r="13" fill="#C9D0D8"/>
+  <circle cx="250" cy="144" r="13" fill="#C9D0D8"/>
+  <rect x="148" y="236" width="1304" height="648" rx="12" fill="#E7EAEE"/>
+  <rect x="208" y="296" width="354" height="10" rx="5" fill="#2443C9"/>
+  <text x="208" y="390" fill="#0E1A2B" font-family="Arial, sans-serif" font-size="54" font-weight="700">Success Academy</text>
+  <text x="208" y="454" fill="#566578" font-family="Arial, sans-serif" font-size="29">School website and family portal</text>
+  <rect x="208" y="510" width="326" height="4" rx="2" fill="#C9D0D8"/>
+  <rect x="208" y="536" width="284" height="4" rx="2" fill="#C9D0D8"/>
+  <rect x="208" y="606" width="180" height="58" rx="6" fill="#2443C9"/>
+  <rect x="838" y="302" width="490" height="450" rx="16" fill="#F7F8FA" stroke="#C9D0D8" stroke-width="3"/>
+  <path d="M1083 414L1201 510V650H965V510L1083 414Z" fill="#E7EAEE" stroke="#566578" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M1040 650V548H1126V650" stroke="#2443C9" stroke-width="12"/>
+  <path d="M941 511L1083 392L1225 511" stroke="#2443C9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="190" y="924" width="1220" height="4" rx="2" fill="#C9D0D8"/>
+</svg>
