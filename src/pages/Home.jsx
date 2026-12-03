@@ -93,8 +93,6 @@ function DeferredSection({ render }) {
 
 function Home() {
   const [activeFilter, setActiveFilter] = useState('all')
-  const [openProject, setOpenProject] = useState('ToolboxHub')
-  const [renderedProject, setRenderedProject] = useState('ToolboxHub')
   const [formValues, setFormValues] = useState({
     name: '',
     contact: '',
@@ -126,19 +124,6 @@ function Home() {
 
   const handleFilterChange = (filter) => {
     setActiveFilter(filter)
-    const firstProject = projects.find((project) => filter === 'all' || project.category === filter)
-    setOpenProject(firstProject?.name ?? '')
-    setRenderedProject(firstProject?.name ?? '')
-  }
-
-  const handleProjectToggle = (name) => {
-    if (openProject === name) {
-      setOpenProject('')
-      return
-    }
-
-    setRenderedProject(name)
-    setOpenProject(name)
   }
 
   const validate = () => {
@@ -221,8 +206,7 @@ function Home() {
                 Taking freelance and contract work from Lagos, worldwide
               </p>
               <h1 className="hero-title" id="hero-title">
-                I build web products people actually use.
-                <span> From first sketch to live launch.</span>
+                Hello<span>.</span><br />I’m Onos<br />Full Stack Developer<span>.</span>
               </h1>
               <p className="hero-intro">
                 I help businesses turn ideas and everyday challenges into useful, dependable web
@@ -236,10 +220,10 @@ function Home() {
 
             <figure className="hero-portrait">
               <img
-                src="/images/onos-portrait.jpg"
+                src="/images/onos-new-portrait.jpg"
                 alt="Onos Jephtha Eloho, full stack developer"
-                width="800"
-                height="1096"
+                width="988"
+                height="1280"
                 fetchPriority="high"
               />
               <figcaption className="portrait-caption">
@@ -261,7 +245,7 @@ function Home() {
         <div className="container">
           <div className="section-heading">
             <p className="section-kicker">Selected work</p>
-            <h2 className="section-title" id="projects-title">Products built around real needs</h2>
+            <h2 className="section-title" id="projects-title">Projects<span>.</span></h2>
             <p className="section-intro">Explore a selection of products, marketplaces and business sites.</p>
           </div>
 
@@ -281,36 +265,20 @@ function Home() {
 
           <div className="project-list">
             {visibleProjects.map((project) => {
-              const isOpen = openProject === project.name
-              const shouldRenderDetails = renderedProject === project.name
+              const isOpen = true
+              const shouldRenderDetails = true
               const id = projectId(project.name)
               return (
                 <article className={`project-entry${isOpen ? ' is-open' : ''}`} key={project.name}>
-                  <button
-                    className="project-toggle"
-                    type="button"
-                    aria-expanded={isOpen}
-                    aria-controls={`${id}-details`}
-                    onClick={() => handleProjectToggle(project.name)}
-                  >
+                  <div className="project-toggle">
                     <span className="project-name">{project.name}</span>
                     <span className="project-sector">{project.sector}</span>
-                    <span className="project-toggle-icon" aria-hidden="true">{isOpen ? '−' : '+'}</span>
-                  </button>
+                  </div>
                   <div
                     className="project-expansion"
                     id={`${id}-details`}
                     aria-hidden={!isOpen}
                     inert={!isOpen}
-                    onTransitionEnd={(event) => {
-                      if (
-                        event.propertyName === 'grid-template-rows' &&
-                        !isOpen &&
-                        renderedProject === project.name
-                      ) {
-                        setRenderedProject('')
-                      }
-                    }}
                   >
                     <div className="project-details">
                       {shouldRenderDetails && (
